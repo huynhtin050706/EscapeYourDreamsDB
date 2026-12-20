@@ -2,7 +2,7 @@
 A relational database design and SQL artifact set created for the **Escape Your Dreams** business scenario, focused on structured entity modeling, data integrity, and operational queries.
 
 ## Overview
-**Domain:** Business operations and record tracking for Escape Your Dreams
+**Domain:** Implementing business operations database and record tracking for Escape Your Dreams
 
 - **1. Catalog & Challenges**
 Dream Rooms (Dream_Rooms): The escape-room experiences—themes, difficulty levels, time limits, max team size, base pricing, failure "punishment" descriptions, and active status.
@@ -24,13 +24,14 @@ Puzzle Attempts (Puzzle_Attempts): Per-puzzle performance within a session (solv
 Reviews (Reviews): Post-session customer feedback (1–5 rating and comment) tied to both a session and a customer.
 Room Win-Rate Alerts (Room_Winrate_Alerts): Automated/logged difficulty flags (populated by the trg_check_room_win_rate_insert trigger and historical inserts) when a room’s win rate drops below 10%, tracking calculated rate, games evaluated, recommended actions, and resolution status.
 
-**Scope:** Academic databased design project; main goal is to showcase the ability to plan out schema instead of a production web app.
+**Scope:** Academic database design project; main goal is to showcase students’ ability to plan out schema.
 
 ## Key Artifacts
 - Schema & automation script (.sql) — Defines EscapeYourDreamsDB, all 12 tables (Dream_Rooms, Puzzles, Customers, Teams, Team_Members, Employees, Bookings, Payments, Game_Sessions, Puzzle_Attempts, Reviews, Room_WinRate_Alerts), foreign/unique/check constraints, reporting indexes, the trg_check_room_win_rate_insert trigger, and the GetRoomBookings stored procedure
 - Seed data (embedded in script) — Sample inserts for rooms, puzzles, customers, teams, team members, employees, bookings, payments, game sessions, puzzle attempts, reviews, and historical win-rate alerts
 - Scenario & reporting queries (embedded in script) — SELECT queries for top-priced rooms, easy rooms, game masters, failed sessions, upcoming bookings, and 5-star reviews
-- ERD diagram — (Add path once exported, e.g., docs/erd.png)
+- ERD diagram - https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&title=EscapeYourDreamDB%20ERD%20Diagram&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1ECfRFaJPE3QhYBJ6yRCbnK9wf0670zK2%26export%3Ddownload
+
 ## Tech Stack
 - **Database:** MySQL
 - **Modeling:** ERD & relational normalization design
